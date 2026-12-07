@@ -13,7 +13,7 @@ I design and build small products that make everyday life a little easier — fr
 
 | Project | What it is | Tech |
 |---|---|---|
-| [**ShintoAR-App**](https://github.com/Hatei5/ShintoAR-App) | AR stamp-rally app that teaches Shinto culture and shrine etiquette at Meiji Shrine (university major project) | Unity · Vuforia · C# |
+| [**ShintoAR-App**](https://github.com/Hatei5/ShintoAR-App) | AR stamp-rally app that teaches Shinto culture and shrine etiquette at Meiji Shrine (university major project) — [▶ demo video](https://youtu.be/uRfCRHwdSEA) | Unity · Vuforia · C# |
 | [**foodie-frenzy**](https://github.com/Hatei5/foodie-frenzy) | Campus AR game introducing Malaysian food to new students — [▶ demo video](https://youtu.be/JL5tPHgswrg) | Unity · AR · Blender |
 | [**secretary-app**](https://github.com/Hatei5/secretary-app) | Offline "personal secretary" for weekly planning, tasks and habits — [▶ live demo](https://hatei5.github.io/secretary-app/) | HTML · CSS · JS (PWA) |
 | [**lovelytown.website**](https://github.com/Hatei5/lovelytown.website) | Interactive advertising website (university project) | HTML · CSS · JS |
